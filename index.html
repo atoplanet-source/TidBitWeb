@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tidbit — Learn something new in 30 seconds</title>
+    <meta name="description" content="Bold, bite-sized stories across History, Science, Art, Economics, Sports, Crime, and Math. One surprising fact per page.">
+
+    <!-- Inter font (800 ExtraBold + 900 Black) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@800;900&display=swap" rel="stylesheet">
+
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Section 1: Hero -->
+    <section class="page-section" style="background:#6B4C9A; color:#FFD60A;">
+        <div class="section-inner">
+            <h1 class="hero-title">Tidbit</h1>
+            <p class="hero-tagline">Learn something new in 30 seconds.</p>
+        </div>
+    </section>
+
+    <!-- Section 2: What -->
+    <section class="page-section" style="background:#00ACC1; color:#FFFFFF;">
+        <div class="section-inner">
+            <p class="statement">One surprising fact. One page at a time.</p>
+        </div>
+    </section>
+
+    <!-- Section 3: Hook -->
+    <section class="page-section" style="background:#E53935; color:#FFFFFF;">
+        <div class="section-inner">
+            <p class="statement">Did you know the shortest war in history lasted 38 minutes?</p>
+            <p class="subtext">That's a Tidbit.</p>
+        </div>
+    </section>
+
+    <!-- Section 4: Format -->
+    <section class="page-section" style="background:#43A047; color:#FFFFFF;">
+        <div class="section-inner">
+            <p class="statement">Bold text. Bright colors. No scrolling walls of text.</p>
+        </div>
+    </section>
+
+    <!-- Section 5: Breadth -->
+    <section class="page-section" style="background:#FF9800; color:#000000;">
+        <div class="section-inner">
+            <p class="statement">1,500+ stories across 7 categories.</p>
+            <div class="category-badges">
+                <span class="badge" style="--badge-color:#6B4C9A;">
+                    <span class="badge-dot" style="background:#6B4C9A;"></span>HIST
+                </span>
+                <span class="badge" style="--badge-color:#1976D2;">
+                    <span class="badge-dot" style="background:#1976D2;"></span>SCI
+                </span>
+                <span class="badge" style="--badge-color:#B33951;">
+                    <span class="badge-dot" style="background:#B33951;"></span>ART
+                </span>
+                <span class="badge" style="--badge-color:#2D6A4F;">
+                    <span class="badge-dot" style="background:#2D6A4F;"></span>ECON
+                </span>
+                <span class="badge" style="--badge-color:#E65100;">
+                    <span class="badge-dot" style="background:#E65100;"></span>SPORT
+                </span>
+                <span class="badge" style="--badge-color:#5D4037;">
+                    <span class="badge-dot" style="background:#5D4037;"></span>CRIME
+                </span>
+                <span class="badge" style="--badge-color:#00838F;">
+                    <span class="badge-dot" style="background:#00838F;"></span>MATH
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Lead-in -->
+    <section class="page-section" style="background:#1E88E5; color:#FFFFFF;">
+        <div class="section-inner">
+            <p class="statement">Swipe through real articles. Right here.</p>
+        </div>
+    </section>
+
+    <!-- Section 7: Article Preview -->
+    <section class="page-section preview-section" style="background:#F8F7F4; color:#0D0D0D;">
+        <div class="section-inner">
+            <p class="statement preview-heading">Try a few.</p>
+            <div class="swiper story-swiper">
+                <div class="swiper-wrapper" id="story-cards">
+                    <!-- Cards injected by JS -->
+                </div>
+            </div>
+            <div class="loading-indicator" id="loading-indicator">Loading stories...</div>
+        </div>
+    </section>
+
+    <!-- Section 8: CTA / Waitlist -->
+    <section class="page-section" style="background:#EC407A; color:#FFFFFF;">
+        <div class="section-inner">
+            <p class="statement">Coming to iPhone soon.</p>
+            <form id="waitlist-form" class="waitlist-form">
+                <input type="email" id="email-input" placeholder="your@email.com" required autocomplete="email">
+                <button type="submit" id="submit-btn">Join the waitlist</button>
+            </form>
+            <p class="form-message" id="form-message"></p>
+        </div>
+    </section>
+
+    <!-- Section 9: Footer -->
+    <section class="footer-section" style="background:#0D0D0D; color:rgba(255,255,255,0.7);">
+        <p>Tidbit 2026</p>
+    </section>
+
+    <!-- Reader Overlay -->
+    <div class="reader-overlay" id="reader-overlay">
+        <div class="reader-container" id="reader-container">
+            <button class="reader-close" id="reader-close">&times;</button>
+            <div class="swiper reader-swiper" id="reader-swiper">
+                <div class="swiper-wrapper" id="reader-pages">
+                    <!-- Pages injected by JS -->
+                </div>
+            </div>
+            <div class="reader-dots" id="reader-dots"></div>
+        </div>
+    </div>
+
+    <!-- Swiper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Supabase JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>

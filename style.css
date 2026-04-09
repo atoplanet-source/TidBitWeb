@@ -1,0 +1,456 @@
+/* ========================================
+   Tidbit Landing Page
+   Elevated sibling of the iOS app
+   ======================================== */
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+}
+
+/* ========================================
+   Full-bleed section pages
+   ======================================== */
+
+.page-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.section-inner {
+    max-width: 900px;
+    width: 100%;
+    padding: 48px 24px;
+    text-align: center;
+}
+
+/* ========================================
+   Typography
+   ======================================== */
+
+.hero-title {
+    font-weight: 900;
+    font-size: 80px;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin-bottom: 24px;
+}
+
+.hero-tagline {
+    font-weight: 800;
+    font-size: 28px;
+    line-height: 1.1;
+    opacity: 0.9;
+}
+
+.statement {
+    font-weight: 900;
+    font-size: 48px;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+}
+
+.subtext {
+    font-weight: 800;
+    font-size: 20px;
+    line-height: 1.1;
+    margin-top: 32px;
+    opacity: 0.85;
+}
+
+/* ========================================
+   Category Badges (Section 5)
+   ======================================== */
+
+.category-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 48px;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #000000;
+}
+
+.badge-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* ========================================
+   Article Preview Section
+   ======================================== */
+
+.preview-section {
+    min-height: 100vh;
+    padding: 80px 0;
+}
+
+.preview-section .section-inner {
+    max-width: 100%;
+    padding: 0;
+}
+
+.preview-heading {
+    padding: 0 24px;
+    margin-bottom: 48px;
+}
+
+.story-swiper {
+    width: 100%;
+    padding: 0 24px;
+    overflow: visible;
+}
+
+.story-swiper .swiper-wrapper {
+    /* Let swiper handle layout */
+}
+
+.story-card {
+    width: 220px;
+    height: 160px;
+    border-radius: 2px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+    user-select: none;
+    flex-shrink: 0;
+}
+
+.story-card:hover {
+    transform: scale(1.03);
+}
+
+.story-card:active {
+    transform: scale(0.98);
+}
+
+.card-badge {
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    opacity: 0.85;
+}
+
+.card-title {
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 1.1;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.loading-indicator {
+    font-weight: 800;
+    font-size: 16px;
+    text-align: center;
+    padding: 24px;
+    opacity: 0.5;
+    display: none;
+}
+
+.loading-indicator.visible {
+    display: block;
+}
+
+/* ========================================
+   Waitlist Form (Section 8)
+   ======================================== */
+
+.waitlist-form {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 48px;
+    flex-wrap: wrap;
+}
+
+.waitlist-form input[type="email"] {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    padding: 16px 24px;
+    border: none;
+    border-radius: 2px;
+    background: #FFFFFF;
+    color: #0D0D0D;
+    width: 320px;
+    max-width: 100%;
+    outline: none;
+}
+
+.waitlist-form input[type="email"]::placeholder {
+    color: #999999;
+}
+
+.waitlist-form button {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-weight: 900;
+    font-size: 18px;
+    padding: 16px 32px;
+    border: 2px solid #FFFFFF;
+    border-radius: 2px;
+    background: transparent;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+    white-space: nowrap;
+}
+
+.waitlist-form button:hover {
+    background: #FFFFFF;
+    color: #EC407A;
+}
+
+.waitlist-form button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.form-message {
+    font-weight: 800;
+    font-size: 18px;
+    margin-top: 24px;
+    text-align: center;
+    min-height: 28px;
+}
+
+/* ========================================
+   Footer
+   ======================================== */
+
+.footer-section {
+    padding: 48px 24px;
+    text-align: center;
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/* ========================================
+   Reader Overlay
+   ======================================== */
+
+.reader-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.85);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.reader-overlay.active {
+    display: flex;
+    opacity: 1;
+}
+
+.reader-container {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    height: 85vh;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.reader-close {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.3);
+    border: none;
+    color: #FFFFFF;
+    font-size: 28px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    font-weight: 900;
+}
+
+.reader-close:hover {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.reader-swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.reader-page {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 80px 24px 40px;
+    width: 100%;
+    height: 100%;
+}
+
+.reader-page-text {
+    font-weight: 900;
+    font-size: 36px;
+    line-height: 1.1;
+}
+
+.reader-page-title {
+    font-weight: 900;
+    font-size: 44px;
+    line-height: 1.1;
+    padding-top: 40px;
+}
+
+.reader-dots {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 6px;
+    z-index: 10;
+}
+
+.reader-dot {
+    width: 8px;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 1px;
+    transition: width 0.2s ease, background 0.2s ease;
+}
+
+.reader-dot.active {
+    width: 16px;
+    background: #FFFFFF;
+}
+
+/* ========================================
+   Responsive: Mobile
+   ======================================== */
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 56px;
+    }
+
+    .hero-tagline {
+        font-size: 22px;
+    }
+
+    .statement {
+        font-size: 32px;
+    }
+
+    .subtext {
+        font-size: 16px;
+    }
+
+    .section-inner {
+        padding: 32px 24px;
+    }
+
+    .category-badges {
+        gap: 12px;
+        margin-top: 36px;
+    }
+
+    .badge {
+        font-size: 11px;
+    }
+
+    .story-card {
+        width: 160px;
+        height: 120px;
+        padding: 12px;
+    }
+
+    .card-title {
+        font-size: 15px;
+    }
+
+    .card-badge {
+        font-size: 10px;
+    }
+
+    .waitlist-form input[type="email"] {
+        width: 100%;
+        font-size: 16px;
+        padding: 14px 20px;
+    }
+
+    .waitlist-form button {
+        width: 100%;
+        font-size: 16px;
+        padding: 14px 24px;
+    }
+
+    .waitlist-form {
+        padding: 0 24px;
+    }
+
+    .reader-container {
+        max-width: 100%;
+        height: 100vh;
+        border-radius: 0;
+    }
+
+    .reader-page-text {
+        font-size: 28px;
+    }
+
+    .reader-page-title {
+        font-size: 36px;
+    }
+}
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .statement {
+        font-size: 40px;
+    }
+
+    .story-card {
+        width: 200px;
+        height: 140px;
+    }
+}
